@@ -7,8 +7,7 @@ The project demonstrates practical Excel data analysis skills, including formula
 
 ## Dashboard Preview
 
-![Sales Performance Dashboard](Sales-Performance-Dashboard.png.pdf)
-
+![Sales Performance Dashboard](Sales_Performance_Dashboard.png.pdf)
 
 ## Business Objectives
 - Evaluate overall sales and profitability.
